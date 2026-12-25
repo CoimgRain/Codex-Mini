@@ -6,10 +6,10 @@
     <description>GPT Mini 官方更新源</description>
     <language>zh-CN</language>
     <item>
-      <title>GPT Mini v5.11.3</title>
-      <sparkle:releaseNotesLink>https://github.com/CoimgRain/Codex-Mini/releases/tag/codex-mini-v5.11.3</sparkle:releaseNotesLink>
-      <pubDate>Wed, 23 Dec 2026 14:30:16 +0000</pubDate>
-      <enclosure url="https://github.com/CoimgRain/Codex-Mini/releases/download/codex-mini-v5.11.3/GPTMini_v5.11.3_macOS_Intel.dmg" length="52698135" type="application/octet-stream" sparkle:version="5113" sparkle:shortVersionString="5.11.3" sparkle:edSignature="oEYEEWld6VF6PB7ZqRvVUGPLYf/lGCGP0zjtNvyfm1ez2lsIshJJGUcPBB8tS48K3KVIABItk736oCwCSlurCw==" />
+      <title>GPT Mini v5.12.0</title>
+      <sparkle:releaseNotesLink>https://github.com/CoimgRain/Codex-Mini/releases/tag/codex-mini-v5.12.0</sparkle:releaseNotesLink>
+      <pubDate>Fri, 25 Dec 2026 17:41:22 +0000</pubDate>
+      <enclosure url="https://github.com/CoimgRain/Codex-Mini/releases/download/codex-mini-v5.12.0/GPTMini_v5.12.0_macOS_Intel.dmg" length="52741854" type="application/octet-stream" sparkle:version="5120" sparkle:shortVersionString="5.12.0" sparkle:edSignature="rmI1znjVsZvJ3Rr4/hrtZKWtt8Kpu4NjZgdMNGMPTQq1Yte2mcdaJkH50Tcw7KbbnS0NDf928cl6KQiRMmD3CA==" />
     </item>
   </channel>
 </rss>
