@@ -23,41 +23,35 @@ GPT Mini 是一个把手机浏览器连接到电脑 ChatGPT 中 Codex 的轻量�
 
 ## 当前发布版本
 
-- 版本：v5.12.0（macOS / Windows）；Android v2.0.3
-- 🍎 **Mac · Apple 芯片（M 系列）** → [GPT Mini v5.12.0（Apple Silicon 版）](https://github.com/CoimgRain/Codex-Mini/releases/download/codex-mini-v5.12.0/GPTMini_v5.12.0_macOS_AppleSilicon.dmg)
-- 💻 **Mac · Intel 芯片（x86）** → [GPT Mini v5.12.0（Intel Mac 版）](https://github.com/CoimgRain/Codex-Mini/releases/download/codex-mini-v5.12.0/GPTMini_v5.12.0_macOS_Intel.dmg)
-- 🪟 **Windows（10 / 11，64 位）** → [GPT Mini v5.12.0（Windows 版）](https://github.com/CoimgRain/Codex-Mini/releases/download/codex-mini-v5.12.0/GPTMini_v5.12.0_Windows_Setup.exe)
-- 🤖 **Android 手机专用（v2.0.3 · 通用 WebView 版）** → [GPT Mini Android v2.0.3（通用 WebView 版）](https://github.com/CoimgRain/Codex-Mini/releases/download/codex-mini-v5.12.0/GPTMini_Android_v2.0.3.apk)
+- 版本：v5.12.1（macOS / Windows）；Android v2.0.3
+- 🍎 **Mac · Apple 芯片（M 系列）** → [GPT Mini v5.12.1（Apple Silicon 版）](https://github.com/CoimgRain/Codex-Mini/releases/download/codex-mini-v5.12.1/GPTMini_v5.12.1_macOS_AppleSilicon.dmg)
+- 💻 **Mac · Intel 芯片（x86）** → [GPT Mini v5.12.1（Intel Mac 版）](https://github.com/CoimgRain/Codex-Mini/releases/download/codex-mini-v5.12.1/GPTMini_v5.12.1_macOS_Intel.dmg)
+- 🪟 **Windows（10 / 11，64 位）** → [GPT Mini v5.12.1（Windows 版）](https://github.com/CoimgRain/Codex-Mini/releases/download/codex-mini-v5.12.1/GPTMini_v5.12.1_Windows_Setup.exe)
+- 🤖 **Android 手机专用（v2.0.3 · 通用 WebView 版）** → [GPT Mini Android v2.0.3（通用 WebView 版）](https://github.com/CoimgRain/Codex-Mini/releases/download/codex-mini-v5.12.1/GPTMini_Android_v2.0.3.apk)
 - 图文安装说明：[macOS 版（PDF）](docs/Codex%20Mini%20Mac%20%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf) ｜ [Windows 版（PDF）](docs/Codex%20Mini%20Windows%20%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf)
-- Release 页面：[codex-mini-v5.12.0](https://github.com/CoimgRain/Codex-Mini/releases/tag/codex-mini-v5.12.0)
+- Release 页面：[codex-mini-v5.12.1](https://github.com/CoimgRain/Codex-Mini/releases/tag/codex-mini-v5.12.1)
 - 安装方式：macOS 拖入「应用程序」；Windows 双击安装；Android 在手机上安装 APK。
 
 > ⚠️ **5.3.0 外网入口已从 HTTP 升级为 HTTPS**
 >
 > 升级电脑端后，请重新扫描二维码或重新复制完整网址。iPhone / iPad 上旧的主屏幕 Web App 建议删除后，用新的 HTTPS 网址重新添加；也可以把旧网址开头的 `http://` 手动改为 `https://`。后续 HTTP 入口可能逐步停用，继续使用旧地址可能无法连接。
 
-### 最新版 V5.12.0（Mac / Windows）
+### 最新版 V5.12.1（Mac / Windows）
 
 #### 🆕 新增
 
-- **Dot 活动与文件面板**：支持同步当前助理的活动状态、项目详情和文件入口，直接在手机查看。（Mac / Windows 通用）
-- **Dot 图文与交互资源**：支持图片、文件发送与回显，网站、图片预览和官方交互卡片可直接打开；同步原生已读状态与回复通知。（Mac / Windows 通用）
-- **普通线程预测输入**：桌面显示下一句建议时，可在手机点击或使用 Tab 将建议填入草稿，由你决定是否发送。（Mac / Windows 通用）
-- **圣诞主题**：新增可随时关闭的雪景，固定胶囊与部分气泡呈现立体积雪；支持设备运动产生风雪效果、减少动态效果设置。（Mac / Windows 通用）
+- **提问卡可以跳过**：不想回答时，单题点「跳过」，多题点「跳过整组」。不会替你选择默认答案，也不会发送已填写的草稿。只是想晚点回答，仍可点右上角收起。（Mac / Windows 通用）
 
 #### ⚡ 优化
 
-- **Dot 会话快显**：优先显示同一助理已确认的缓存消息、头像与活动列表，后台刷新，减少每次打开的等待。（Mac / Windows 通用）
-- **统一身份与主题**：名称、头像和近期回复预览同步；消息气泡、发送按钮随助理主题配色，侧栏展开时适当压暗，收起恢复。（Mac / Windows 通用）
-- **液态玻璃侧栏**：活动/文件采用连贯展开的头像胶囊与滑块、原路收回，优化文字对齐、状态图标与折叠屏布局。（Mac / Windows 通用）
-- **普通线程原生发送**：文字和图片优先使用原生消息接口并核对完整内容及回执；保留原有排队与任务隔离。（Mac / Windows 通用）
+- **引导更顺手**：任务运行时，可以用输入框上方的绿色箭头补充要求，也可以把已排队的消息直接引导到当前任务。等待电脑确认时保留内容，避免重复发送。（Mac / Windows 通用）
+- **小助手通知**：连接支持该功能的手机端后，Dot 新消息可显示小助手头像。首次连接和回到前台时会重新同步头像。（Mac / Windows 通用）
+- **冬日界面**：输入框和消息气泡上的积雪更贴合圆角，打开、收起小助手面板时，积雪也会跟着移动。（Mac / Windows 通用）
 
 #### 🐛 修复
 
-- 修复电脑 Dot 中已有纯文字草稿时，手机无法发送新消息的问题：安全暂存旧稿，核对发送后恢复；无法无损恢复的附件或复杂草稿保留不动。（Mac / Windows 通用）
-- 修复 Dot 较长聊天中离屏消息漏读、图片或链接无法打开、右侧面板未展开时无法同步的问题。（Mac / Windows 通用）
-- 修复从手机发送图文消息时，部分原生准备结果被误判为不完整的问题；未确认回执不自动重复发送。（Mac / Windows 通用）
-- 修复手机侧栏收起手势失效、顶部助理名称未对齐和消息图片在玻璃侧栏后没有正确压暗的问题。（Mac / Windows 通用）
+- 修复点击排队消息的「引导」后，消息仍留在队列里、直到当前任务结束才发送的问题。（Mac / Windows 通用）
+- 修复手机上按下引导按钮时恰逢队列刷新，点击偶尔失效或输入框重新抢回焦点的问题。（Mac / Windows 通用）
 
 ### GPT Mini V5 重大更新总览
 
@@ -92,7 +86,7 @@ GPT Mini 是一个把手机浏览器连接到电脑 ChatGPT 中 Codex 的轻量�
 
 ## Windows 版本
 
-官方 Windows 安装包已经随最新 Release 一起发布，文件名是 `GPTMini_v5.12.0_Windows_Setup.exe`。Windows 版支持在 Windows 桌面环境中运行 GPT Mini 控制面板，并保留手机网页控制、线程列表、CDP 受控 Codex、局域网访问、Pro 外网入口和一键自动更新等核心能力。
+官方 Windows 安装包已经随最新 Release 一起发布，文件名是 `GPTMini_v5.12.1_Windows_Setup.exe`。Windows 版支持在 Windows 桌面环境中运行 GPT Mini 控制面板，并保留手机网页控制、线程列表、CDP 受控 Codex、局域网访问、Pro 外网入口和一键自动更新等核心能力。
 
 ## Android 版本
 
@@ -102,7 +96,7 @@ Android 手机专用安装包来自独立仓库的最新 Release，本次文件�
 
 ## 安装与使用
 
-1. 按系统下载对应的 `GPTMini_v5.12.0_macOS_AppleSilicon.dmg`、`GPTMini_v5.12.0_macOS_Intel.dmg`、`GPTMini_v5.12.0_Windows_Setup.exe`；安卓手机用户下载 `GPTMini_Android_v2.0.3.apk`
+1. 按系统下载对应的 `GPTMini_v5.12.1_macOS_AppleSilicon.dmg`、`GPTMini_v5.12.1_macOS_Intel.dmg`、`GPTMini_v5.12.1_Windows_Setup.exe`；安卓手机用户下载 `GPTMini_Android_v2.0.3.apk`
 2. macOS 安装前完整删除旧 `Codex Mini Beta.app`，建议用第三方卸载工具清理旧 App、旧 LaunchAgent 和旧运行目录
 3. macOS 打开 DMG，把 `GPT Mini.app` 拖到 `Applications`；Windows 直接运行 EXE 安装；Android 下载 APK 后按系统提示安装
 4. 打开 GPT Mini
